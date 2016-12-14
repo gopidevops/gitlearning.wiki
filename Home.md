@@ -1,4 +1,8 @@
 # Welcome to the gitlearning wiki!
+
+### Class on sunday evening and tuesday evening were impacted due to internet issues,Will extend upcoming classes
+
+
 Create
 Separate release branches  and perform
 1) Merge between releases to Master
