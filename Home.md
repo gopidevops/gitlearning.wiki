@@ -1,6 +1,7 @@
 # Welcome to the gitlearning wiki!
 
-### Class on sunday evening and tuesday evening were impacted due to internet issues,Will extend upcoming classes
+### Next class will be on 18-Dec-2016 evening
+### Also meeting link would change stay tuned for updates
 
 
 Create
