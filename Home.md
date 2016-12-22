@@ -25,3 +25,28 @@ Create a collection of objects use foreach to list out unique values from the co
 6) Perform connectivity checks for DB and run a DB query execution
 7) Use powershell to create backups of files / folders recursively
 
+###Jenkins Assignment
+1) Create freestyle Jenkins job to perform automated builds
+2) Setup Build compilation -> Unit test Validation -> Code Analysis -> Package Creation -> Deploy to apache tomcat
+3) Create jenkins job that will automatically generate jobs with predefined configuration
+    (a):Branch specific for the release
+    (b): Build/Release number
+     (c): Build step echo release <number>
+### GIT
+1) Create Branches for features, patches, Releases
+2) Merge all branches to Master branch
+3) Create Pull requests to merge you test code to specific branches not master
+4) Create forks with pull requests for master
+5) Setup auto merge between branches and master branch
+6) Lock/archive branches from accessing for feature release branches
+
+### SVN
+1) Create Branches for features, patches, Releases
+2) Merge all branches to trunk
+3) Setup auto merge between branches and trunk
+4) Lock/archive branches from accessing for release branches
+
+###Jira
+1) Create Custom dashboards for both Kanban and agile scrum teams
+2) Link Jira with SVN/GIT so that we can associate a check-in / commit with Jira user story /defect / bug / task
+3) Setup local Jira instance with custom DB and setup DB backup for Jira instances
