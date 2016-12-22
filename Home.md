@@ -50,3 +50,8 @@ Create a collection of objects use foreach to list out unique values from the co
 1) Create Custom dashboards for both Kanban and agile scrum teams
 2) Link Jira with SVN/GIT so that we can associate a check-in / commit with Jira user story /defect / bug / task
 3) Setup local Jira instance with custom DB and setup DB backup for Jira instances
+
+###Python
+1) Read contents of text file
+2) Modify a string value in text file or xml file
+3) Use python to extract and deploy contents of a package
