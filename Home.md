@@ -55,3 +55,11 @@ Create a collection of objects use foreach to list out unique values from the co
 1) Read contents of text file
 2) Modify a string value in text file or xml file
 3) Use python to extract and deploy contents of a package
+
+###Shell
+1) Create a script to delete files older than 1 day from a folder
+2) Create a script which recycles jenkins services @ 12AM everyday
+3) Create a script that would read apache log and provide errors in a separate text file
+4) Create script for performing SVN dump creation
+5) Create script to reboot your VM @ 1 AM EST if no user process is running
+6) Script to log active users in VM  
