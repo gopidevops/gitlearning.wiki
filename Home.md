@@ -63,3 +63,7 @@ Create a collection of objects use foreach to list out unique values from the co
 4) Create script for performing SVN dump creation
 5) Create script to reboot your VM @ 1 AM EST if no user process is running
 6) Script to log active users in VM  
+
+###Vagrant
+1) Create shell / batch /powershell script to automate vagrant installation 
+2) Once the step 1 is achieved create a Shell / batch  /powershell script that would import base box of your choice
